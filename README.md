@@ -136,4 +136,4 @@ Key variables in `uas_wave16.csv`:
 
 ## Acknowledgments
 
-Research supported by NSF Grant SES-1758808, Bill & Melinda Gates Foundation, and National Institute on Aging.
+The research was partially supported by the U.S. National Science Foundation Grant SES-1758808 awarded to the second author. The project relies on data from survey(s) administered by the [Understanding America Study (UAS)](https://uasdata.usc.edu/), maintained by the Center for Economic and Social Research (CESR) at the University of Southern California (USC). The content of this paper is solely the responsibility of the authors and does not necessarily represent the official views of USC or UAS. The collection of the UAS COVID-19 tracking data is supported in part by the Bill & Melinda Gates Foundation and by grant U01AG054580 from the National Institute on Aging. This research uses survey data from Carnegie Mellon University's Delphi Group through data sharing. Please visit https://cmu-delphi.github.io/delphi-epidata/symptom-survey/ for further information on the survey.
