@@ -2,7 +2,7 @@
 
 Replication code for:
 
-> Das, S. and Lahiri, P. (2025). "Approximate hierarchical Bayes small area estimation using Natural Exponential Family with Quadratic Variance Function and poststratification." *Survey Methodology*, **51**(2).
+> Das, S. and Lahiri, P. (2025). "Approximate hierarchical Bayes small area estimation using Natural Exponential Family with Quadratic Variance Function and poststratification." *Survey Methodology*, **51**(2). [[PDF]](https://publications.gc.ca/collections/collection_2025/statcan/12-001-x/12-001-x2025002-11-eng.pdf)
 
 ## Overview
 
