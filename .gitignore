@@ -1,0 +1,30 @@
+# Large binary objects (Stan fits are multi-hundred-MB)
+*.RData
+*.rds
+*.RDS
+
+# Allow the .gitkeep in output/
+!output/.gitkeep
+
+# R session files
+.Rhistory
+.Rproj.user/
+
+# Generated outputs (reproducible from scripts)
+output/*.pdf
+output/*.csv
+output/*.png
+
+# Raw census data (too large; see README for download instructions)
+data/sc-est2019-alldata5.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dropbox conflict files
+*conflicted copy*
+
+# Internal dev files
+PIPELINE_NOTES.md
+*.code-workspace
